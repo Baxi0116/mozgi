@@ -580,5 +580,229 @@
       { "text": "hypotension", "value": true },
       { "text": "dyslipidaemia", "value": false }
     ]
+  },
+  {
+    "question": "Mely tesztek szolgálnak a terhelhetőség meghatározására?",
+    "type": "multi",
+    "answers": [
+      { "text": "6 perces járástávolság teszt", "value": true },
+      { "text": "lépcsőzés", "value": true },
+      { "text": "spiroergometriai labor vizsgálat", "value": true }
+    ]
+  },
+  {
+    "question": "Szívbillentyű műtétet végezhetnek biológiai és mechanikai módon; ha mechanikai, akkor életfogytig tartó anticoagulans szedése javasolt, és nem lehet kontakt sportot végezni.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": true },
+      { "text": "Hamis", "value": false }
+    ]
+  },
+  {
+    "question": "Milyen szövődményeket figyelhetünk meg mellkasműtét után?",
+    "type": "multi",
+    "answers": [
+      { "text": "atelectasia", "value": true },
+      { "text": "pneumonia", "value": true },
+      { "text": "PTX", "value": true },
+      { "text": "tachycardia, bradycardia", "value": true },
+      { "text": "hypotonia, hypertonia", "value": true },
+      { "text": "akut pitvarfibrilláció", "value": true }
+    ]
+  },
+  {
+    "question": "Mi segít a myocardialis infarktus diagnosztizálásában?",
+    "type": "multi",
+    "answers": [
+      { "text": "vérnyomás", "value": false },
+      { "text": "szubjektív panasz: angina pectoris", "value": true },
+      { "text": "occlusio: transthoracalis echokardiográfia", "value": true },
+      { "text": "ST-elevatio: EKG", "value": true },
+      { "text": "labor: enzim (CK)", "value": true }
+    ]
+  },
+  {
+    "question": "Pacemaker-beültetés után (posztoperatív 4–6 hétig) azért nem lehet 90 fok fölé vinni a kart, mert meg kell várni, amíg az elektróda az érfalban szervül.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": true },
+      { "text": "Hamis", "value": false }
+    ]
+  },
+  {
+    "question": "Kamrai fibrilláció (VF) esetén azonnali újraélesztés szükséges.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": true },
+      { "text": "Hamis", "value": false }
+    ]
+  },
+  {
+    "question": "Pitvarfibrilláció után milyen gyógyszeres kezelés javasolt?",
+    "type": "multi",
+    "answers": [
+      { "text": "aspirin protect", "value": false },
+      { "text": "béta-blokkoló", "value": true },
+      { "text": "kalciumcsatorna-blokkoló", "value": true },
+      { "text": "véralvadásgátló", "value": true }
+    ]
+  },
+  {
+    "question": "Melyik állítás HAMIS a 2-es típusú diabetes mellitusra?",
+    "type": "bool",
+    "answers": [
+      { "text": "A 2-es típusú diabetes az összes diagnosztizált diabeteses eset kb. 90–95%-át teheti ki.", "value": false },
+      { "text": "A 2-es típusú diabetest korábban nem inzulinfüggő diabetes mellitusnak nevezték.", "value": false },
+      { "text": "A 2-es típusú diabetes összefügg az idősebb korral, az elhízással, a családi halmozódással, a korábbi gesztációs diabetesszel, a károsodott glükózanyagcserével, a fizikai inaktivitással és a rasszal/etnikummal.", "value": false },
+      { "text": "2-es típusú diabetest soha nem diagnosztizálnak gyermekeknél és serdülőknél.", "value": true }
+    ]
+  },
+  {
+    "question": "Melyek a scalenus típusú TOS tünetei?",
+    "type": "multi",
+    "answers": [
+      { "text": "A scalenus izom tapadása a fossa supraclavicularisban fájdalmas.", "value": true },
+      { "text": "A Wechsler-teszt pozitív, mert az a. radialis pulzusa nem tapintható.", "value": true },
+      { "text": "A nyaki extensorok fokozott tónusa.", "value": false },
+      { "text": "A vállöv depressziója.", "value": false }
+    ]
+  },
+  {
+    "question": "Mit jelent az izompumpa-mechanizmus?",
+    "type": "bool",
+    "answers": [
+      { "text": "Az alsó végtag vázizmainak ciklikus, ritmikus összehúzódása és elernyedése elősegíti a vénás keringést.", "value": true },
+      { "text": "A vázizmok excentrikus munkája elősegíti a vénás keringést.", "value": false },
+      { "text": "A szinergista izmok elősegítik a vénás keringést.", "value": false },
+      { "text": "Az agonista–antagonista viszonyban lévő izmok elősegítik a vénás keringést.", "value": false }
+    ]
+  },
+  {
+    "question": "Az elmúlt 24 órában fennálló hemodinamikailag stabil állapot az akut myocardialis infarktus (AMI) akut szakaszában a mobilizáció megkezdésének feltétele.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": false },
+      { "text": "Hamis", "value": true }
+    ]
+  },
+  {
+    "question": "A nyirokrendszer fő feladata a vénás keringés támogatása és a véráramlás egyensúlyának fenntartása az intracelluláris folyadék elvezetésével.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": false },
+      { "text": "Hamis", "value": true }
+    ]
+  },
+  {
+    "question": "Mely terápiás módszer alkalmazható Fontaine IV. stádiumban?",
+    "type": "bool",
+    "answers": [
+      { "text": "Alacsony frekvenciájú elektroterápia", "value": false },
+      { "text": "Svédmasszázs", "value": false },
+      { "text": "Az érintett alsó végtag posztoperatív fizioterápiája amputáció után", "value": true },
+      { "text": "Az érintett oldal mozgásterápiája amputáció előtt tilos", "value": false }
+    ]
+  },
+  {
+    "question": "Mely állítások igazak a nyirokdrenázsra?",
+    "type": "multi",
+    "answers": [
+      { "text": "A drenázs hatására bőrpír jelentkezik.", "value": false },
+      { "text": "Az inaktív nyirokkapillárisok megnyílnak.", "value": true },
+      { "text": "A nyirokkeringés javul.", "value": true },
+      { "text": "Speciális masszázstechnika.", "value": true }
+    ]
+  },
+  {
+    "question": "Hogyan épül fel az intervallum tréning TOS esetén?",
+    "type": "multi",
+    "answers": [
+      { "text": "Az intenzitás a maximális erő 25–35%-a, ezzel határozzuk meg a maximális ismétlésszámot a felmérés és a tréning során.", "value": true },
+      { "text": "Az első lépés az érintett izom maximális erejének meghatározása.", "value": true },
+      { "text": "Az optimális ismétlésszám a tréning során a maximális ismétlésszám 80–90%-a.", "value": true },
+      { "text": "A légzőgyakorlatokat a tréning alacsony intenzitású fázisában alkalmazzuk.", "value": false }
+    ]
+  },
+  {
+    "question": "Melyik állítás IGAZ az 1-es típusú diabetes mellitusra?",
+    "type": "bool",
+    "answers": [
+      { "text": "Ez a diabetesforma általában idősebb felnőtteket érint.", "value": false },
+      { "text": "Az 1-es típusú diabetes az összes diagnosztizált eset 50–60%-át teheti ki.", "value": false },
+      { "text": "Az 1-es típusú diabetes kockázati tényezői között autoimmun, genetikai és környezeti tényezők lehetnek.", "value": true },
+      { "text": "Az 1-es típusú diabetes általában inzulinrezisztenciával kezdődik, amikor a sejtek nem megfelelően használják fel az inzulint.", "value": false }
+    ]
+  },
+  {
+    "question": "Mely állítások IGAZAK a szívbetegek edzéspulzusának meghatározására?",
+    "type": "multi",
+    "answers": [
+      { "text": "A terheléses teszt folytatható, és a HRmax meghatározására a (220 – életkor) képlet alkalmazható, ha a betegnek csak szubjektív tünetei vannak.", "value": false },
+      { "text": "20 éves kor felett a HRmax-ot a (220 – életkor) képlettel határozzuk meg (Karvonen), ha terhelés alatt nincs tünet.", "value": false },
+      { "text": "Az egyéni edzéspulzus meghatározásához a nyugalmi pulzust kétszer vonjuk le a HRmax-ból.", "value": false },
+      { "text": "Szívbetegeknél az intenzitás a terheléses vizsgálattal meghatározott HRmax 50–75(80)%-a.", "value": true },
+      { "text": "Az aktuális pulzus a tréning alatt légzőgyakorlatokkal csökkenthető.", "value": true }
+    ]
+  },
+  {
+    "question": "A vénás betegségek terápiája a betegség stádiuma szerint történik.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": true },
+      { "text": "Hamis", "value": false }
+    ]
+  },
+  {
+    "question": "Melyek a mozgásterápia szabályai szívbetegeknél sebészi beavatkozás után?",
+    "type": "multi",
+    "answers": [
+      { "text": "Az első posztoperatív napon a pulzusszám 15/perccel emelkedhet.", "value": true },
+      { "text": "Kóros a kardiális válasz, ha a pulzusszám terhelésre csökken.", "value": true },
+      { "text": "A mozgásterápia nem kezdhető el, ha a pulzus 130/perc felett van.", "value": true },
+      { "text": "A mozgásterápia nem kezdhető el, ha a pulzus 40–50/perc alatt van.", "value": true },
+      { "text": "A pericardialis folyadékgyülem abszolút kontraindikáció.", "value": false }
+    ]
+  },
+  {
+    "question": "Mit jelent a CABG?",
+    "type": "bool",
+    "answers": [
+      { "text": "Az érintett koszorúér szűkületének áthidalása (bypass)", "value": true },
+      { "text": "Stent beültetése", "value": false },
+      { "text": "A szűkület eltávolítása", "value": false },
+      { "text": "A koszorúerek tágítása", "value": false },
+      { "text": "A koszorúerek eltávolítása", "value": false },
+      { "text": "A szűkület tágítása stenteléssel", "value": false }
+    ]
+  },
+  {
+    "question": "Az artériás mikrokeringés állapota a Homans-jellel mérhető fel.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": false },
+      { "text": "Hamis", "value": true }
+    ]
+  },
+  {
+    "question": "Mely állítás igaz a szívelégtelenség mozgásterápiájára?",
+    "type": "multi",
+    "answers": [
+      { "text": "NYHA IV. stádiumban dinamikus séta és úszás javasolt.", "value": false },
+      { "text": "Elkezdhető, ha a nyugalmi pulzus 110/perc alatt van.", "value": true },
+      { "text": "Elkezdhető, ha a nyugalmi légzésszám 30/perc felett van.", "value": false },
+      { "text": "A terhelésre emelkedő szisztolés RR relatív kontraindikáció.", "value": false },
+      { "text": "Úszás, kocogás, dinamikus futás javasolt tevékenységek.", "value": false },
+      { "text": "Elkezdhető, ha a betegnek az elmúlt 3 hétben kompenzált volt a keringése.", "value": true }
+    ]
+  },
+  {
+    "question": "Mit jelent a PTCI?",
+    "type": "bool",
+    "answers": [
+      { "text": "Lézertechnikával a bőrön keresztül kialakított mesterséges csatorna", "value": false },
+      { "text": "Bypass-technika a vena saphena magna beültetésével", "value": false },
+      { "text": "A koszorúér tágítása median sternotomiából", "value": false },
+      { "text": "A koszorúér tágítása a bőrön és az a. femoralison keresztül bevezetett katéterrel – percutan transluminalis coronaria intervenció", "value": true }
+    ]
   }
 ]
