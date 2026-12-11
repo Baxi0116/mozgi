@@ -45,7 +45,7 @@
 <script setup lang="ts">
 
 import type { Question } from '@/types/types';
-import questions from '@/assets/data/data.json';
+import questions from '@/assets/data/belgyogyaszat.json';
 import { ref, computed } from 'vue';
 import BoolQuestion from './components/BoolQuestion.vue';
 import MultiQuestion from './components/MultiQuestion.vue';
@@ -156,7 +156,8 @@ const validateAnswer = (answer: number | number[]) => {
 
   }
   else {
-    const correct = (answer as number[]).every(a => currentQuestion.value?.answers[a]?.value)
+    const selected = answer as number[];
+    const correct = (currentQuestion.value?.answers ?? []).every((a, i) => a.value === selected.includes(i));
     questionCorrect.value = correct
     if (correct) {
       correctAnswers.value += 1;

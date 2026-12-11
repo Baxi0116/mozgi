@@ -1,0 +1,584 @@
+[
+  {
+    "question": "Milyen intenzitású mozgásterápián vehet részt egy NORMÁL magasvérnyomású beteg?",
+    "type": "bool",
+    "answers": [
+      { "text": "9 MET", "value": false },
+      { "text": "7 MET", "value": true },
+      { "text": "5 MET alatti", "value": false },
+      { "text": "5-6 MET", "value": false }
+    ]
+  },
+  {
+    "question": "Mi jellemző a szívbetegeknél alkalmazott kardivaszkuláris állóképesség fejlesztő tréningre?",
+    "type": "multi",
+    "answers": [
+      { "text": "meghatározott ütemű légzés – izommunka szinkron szükséges edzés közben", "value": false },
+      { "text": "rezisztencia gyakorlatokat is tartalmazhat", "value": true },
+      { "text": "meghatározott pulzusfrekvencia zónában történő edzés", "value": true },
+      { "text": "anaerob tréning", "value": false }
+    ]
+  },
+  {
+    "question": "Mely érték bejelölése jelzi számunkra, hogy optimális intenzitású a beteg terhelése?",
+    "type": "multi",
+    "answers": [
+      { "text": "szívműtöttek esetében a korai és késői konvalescens szakban az optimális terhelés mértéke a Borg skála szerint 12-13", "value": true },
+      { "text": "szívműtöttek esetében a korai és késői konvalescens szakban az optimális terhelés mértéke a Borg skála szerint 14-15", "value": false },
+      { "text": "szívműtöttek esetében a posztoperatív akut szakban az optimális terhelés mértéke a Borg skála szerint 12-13", "value": false },
+      { "text": "szívműtöttek esetében a posztoperatív akut szakban az optimális terhelés mértéke a Borg skála szerint 9-11", "value": true }
+    ]
+  },
+  {
+    "question": "Mely mozgásformák alkalmazgatóak hatékonyan az alacsony kockázatú szívbetegek mozgásterápiájában?",
+    "type": "multi",
+    "answers": [
+      { "text": "csoportos tréning", "value": true },
+      { "text": "légzőgyakorlatok", "value": false },
+      { "text": "kis- és közepes intenzitású dinamikus gyakorlatok", "value": false },
+      { "text": "rezisztencia gyakorlatok", "value": true }
+    ]
+  },
+  {
+    "question": "A jobbszívfél-elégtelenség tünete lehet:",
+    "type": "bool",
+    "answers": [
+      { "text": "lábszár oedema", "value": true },
+      { "text": "pleuralis folyadékgyülem", "value": false },
+      { "text": "agynyomás-fokozódás", "value": false },
+      { "text": "pápaszsem haematoma", "value": false }
+    ]
+  },
+  {
+    "question": "Szívbetegek korai mobilizációja során mennyivel emelhető az alapfrekvencia az első napokban?",
+    "type": "bool",
+    "answers": [
+      { "text": "10-15 ütés/perc", "value": true },
+      { "text": "25 ütés/perc", "value": false },
+      { "text": "5 ütés/perc", "value": false },
+      { "text": "20 ütés/perc", "value": false }
+    ]
+  },
+  {
+    "question": "Mely állítások igazak a Bypass műtétet követő első posztoperatív nap fizioterápiáka tekintetében?",
+    "type": "multi",
+    "answers": [
+      { "text": "az első posztoperatív nap mozgásterápiájának szerves része a lehető legnagyobb mértékű vállízületi abductio és a vállövi retractio forszírozása a mellkasmobilitás növelése érdekében", "value": false },
+      { "text": "a mozgásterápia folyamatosan monitoros ellenőrzés mellett zajlik.", "value": true },
+      { "text": "a betegek kezelésének szerves részét képezi a beteg egy tömbben történő oldalra és hasra fordítása a decubitus elkerülése érdekében", "value": false },
+      { "text": "a betegek kezelésének szerves részét képezi a légúti váladék mobilizálását és kiürítését szolgáló technikák alkalmazása is.", "value": true }
+    ]
+  },
+  {
+    "question": "Mely Fontaine stádium mozgásterápiás módszere az alsó végtagi intervallum tréning?",
+    "type": "multi",
+    "answers": [
+      { "text": "Fontaine I", "value": true },
+      { "text": "Fontaine II", "value": true },
+      { "text": "Fontaine III", "value": false },
+      { "text": "Fontaine IV", "value": false }
+    ]
+  },
+  {
+    "question": "Melyik állítás NEM igaz a stabil angina pectorisra?",
+    "type": "multi",
+    "answers": [
+      { "text": "ismert körülmények vezetnek a panaszokhoz", "value": false },
+      { "text": "gyakoriságában és súlyosságában nincs változás", "value": true },
+      { "text": "a panaszok több, mint egy hónapja állnak fenn", "value": true },
+      { "text": "az EKG gyakran negatív", "value": false },
+      { "text": "sublingualis nitrát hatására nem enyhül", "value": true }
+    ]
+  },
+  {
+    "question": "Melyek NEM indikációi a tünetlimitált szubmaximális terheléses teszt megszakításának?",
+    "type": "multi",
+    "answers": [
+      { "text": "pulzusszám esése", "value": true },
+      { "text": "RR emelkedettség", "value": true },
+      { "text": "EKG-n ST szkaasz depresszió", "value": false },
+      { "text": "Talk-teszt negativitás", "value": true },
+      { "text": "dyspnoe", "value": false },
+      { "text": "szédülés, hányinger jelentkezik", "value": false }
+    ]
+  },
+  {
+    "question": "Mi tartozik a lymphoedema komplex konzervatív kezeléséhez?",
+    "type": "multi",
+    "answers": [
+      { "text": "lymphdrainage", "value": true },
+      { "text": "bőrgyógyászati kezelés", "value": true },
+      { "text": "súlykontroll", "value": true },
+      { "text": "kompressziós kezelés", "value": true }
+    ]
+  },
+  {
+    "question": "Miért lényeges a guggolási teszt elvégeztetése?",
+    "type": "multi",
+    "answers": [
+      { "text": "szeretnénk az elzáródás magasságáról információt kapni", "value": true },
+      { "text": "provokáljuk a tüneteket lábszár izomzat fájdalma esetén", "value": false },
+      { "text": "az érintett izmok erőállóképességét vizsgáljuk", "value": true },
+      { "text": "provokáljuk a tüneteket a comb izomzat fájdalma esetén", "value": true }
+    ]
+  },
+  {
+    "question": "Mi jellemző a mélyvénás trombózis mozgásterápiájára?",
+    "type": "multi",
+    "answers": [
+      { "text": "a thrombus szervüléséig szigorú ágynyugalom", "value": true },
+      { "text": "intermittáló masszázs alkalmazató a thrombus szervülése előtt", "value": false },
+      { "text": "légzőgyakorlatokat közvetlenül a thrombózis megállapítása után adhatunk", "value": false },
+      { "text": "a thrombus szervüléséig csak pozicionálni lehet a végtagot, tornáztatni nem", "value": true }
+    ]
+  },
+  {
+    "question": "Mely állítások igazak a MET-re nézve?",
+    "type": "multi",
+    "answers": [
+      { "text": "1 MET = alapanyagcsere O2 igénye", "value": false },
+      { "text": "metabolikus equivalens", "value": true },
+      { "text": "1 MET = nyugalomban mért O2 szükséglet", "value": true },
+      { "text": "1 MET = 3,5 ml/perc O2 fogyasztás testsúlykg-ként", "value": true }
+    ]
+  },
+  {
+    "question": "Arteriosclerosis patomechanizmusa: az endothelt károsító tényező hatására a különböző szérum alkotórészek (lipoproteinek) jutnak az intima alá, ott tárolódnak és felhalmozódnak, majd az intima fibrotikus állományának megvastagodása által atheromás plaque alakul ki.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": true },
+      { "text": "Hamis", "value": false }
+    ]
+  },
+  {
+    "question": "A „claudicatio intermittens” a Fontaine III. stádiumra jellemző tünet, kezelésére intervallum tréninget alkalmazunk.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": false },
+      { "text": "Hamis", "value": true }
+    ]
+  },
+  {
+    "question": "Milyen fizioterápiás eljárást alkalmazunk Fontaine III. stádiumban?",
+    "type": "bool",
+    "answers": [
+      { "text": "járástréninget", "value": false },
+      { "text": "értornát", "value": true },
+      { "text": "alsó végtagi anaerob intervallum tréninget", "value": false },
+      { "text": "alsó végtagi aerob intervallum tréninget", "value": false }
+    ]
+  },
+  {
+    "question": "Az atherosclerosis obliterativa diabetica microangiopathiát is okoz.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": true },
+      { "text": "Hamis", "value": false }
+    ]
+  },
+  {
+    "question": "Mi a diabeteses beteg mozgásterápiájának jellemzője?",
+    "type": "bool",
+    "answers": [
+      { "text": "a mozgásterápia célja izomerősítés", "value": false },
+      { "text": "supramaximális intenzitású intervallum tréning is alkalmazható", "value": false },
+      { "text": "közepes intenzitású aerob tréning alkalmazható", "value": true },
+      { "text": "a mozgásterápiának nem célja a testúly csökkentése", "value": false }
+    ]
+  },
+  {
+    "question": "Mi jellemző a cardiomyopathia mozgásterápiájára?",
+    "type": "multi",
+    "answers": [
+      { "text": "légzés frekvenciája alacsonyabb, mint 30bpm", "value": false },
+      { "text": "intenzitás optimális, ha dyspnoe nem jelentkezik talk test alatt", "value": true },
+      { "text": "mozgás terápia alkalmazható dekompenzált állapotban", "value": false },
+      { "text": "A keringés kompenzációja legalább egy hétig szükséges a mozgásterápia megkezdéséhez.", "value": true }
+    ]
+  },
+  {
+    "question": "Mely intenzitás optimális szívelégtelenség esetén?",
+    "type": "multi",
+    "answers": [
+      { "text": "NYHA II. – mozgásterápia, séta, köredzsés", "value": true },
+      { "text": "NYHA III. – mozgásterápia, nordic walking, futás, köredzés", "value": false },
+      { "text": "NYHA IV. – mozgásterápia, lassú séta, nordic walking", "value": false },
+      { "text": "NYHA I. – egyénileg megszabott intenzitású edzés", "value": true }
+    ]
+  },
+  {
+    "question": "Mi jellemző a kardiológiai betegek korai mobilizációjára akut fázisban?",
+    "type": "multi",
+    "answers": [
+      { "text": "légzésszám 5-7-el emelhető", "value": false },
+      { "text": "légzésszám emelkedése 25-30mmhg az első napon", "value": false },
+      { "text": "szívfrekvencia 25-30 bpm-el nőhet az első napon", "value": false },
+      { "text": "4MET terhelhetőség elérése a cél az akut szakasz végére", "value": true },
+      { "text": "első posztoperatív napon 1-2MET a betegek terhelhetősége", "value": true }
+    ]
+  },
+  {
+    "question": "Belégzéskor a vállöv elevált, a diaphragma mély, megrövidült helyzetben helyezkedik el.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": true },
+      { "text": "Hamis", "value": false }
+    ]
+  },
+  {
+    "question": "Melyek congenitalis vitiumok?",
+    "type": "multi",
+    "answers": [
+      { "text": "atrialis septum defektus", "value": true },
+      { "text": "ductus botalli persistens", "value": true },
+      { "text": "fallot tetralogia", "value": true },
+      { "text": "myocradialis infarctus", "value": false }
+    ]
+  },
+  {
+    "question": "Szöveti hypoxia oka lehet billentyű stenosis.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": true },
+      { "text": "Hamis", "value": false }
+    ]
+  },
+  {
+    "question": "Pleuritis esetében mindig az érintett oldalra fektetjük a beteget, a fájdalom csökkentése érdekében.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": false },
+      { "text": "Hamis", "value": true }
+    ]
+  },
+  {
+    "question": "Mi a posturalis drainage?",
+    "type": "bool",
+    "answers": [
+      { "text": "a beteg félülő helyzetben való elhelyezése nehézlégzés esetén", "value": false },
+      { "text": "funkcionális helyzetben való fektetés", "value": false },
+      { "text": "a rekeszizom optimális összehúzódását biztosító helyzetekben való elhelyezkedés", "value": false },
+      { "text": "olyan testhelyzetekben való fektetés, melyben a hörgők lefutásának iránya megegyezik a gravitáció irányával.", "value": true }
+    ]
+  },
+  {
+    "question": "Mi a forszírozott kilégzési technika (FET)?",
+    "type": "bool",
+    "answers": [
+      { "text": "zárt glottis melletti köhögés", "value": false },
+      { "text": "lassú, elnyújtott maximális kilégzés", "value": false },
+      { "text": "maximális belégzés utáni köhögés", "value": false },
+      { "text": "nyitott glottis melletti erőltetett kilégzés", "value": true }
+    ]
+  },
+  {
+    "question": "Belégzéskor hogyan mozdulnak el az alsó bordák a costovertebralis és costotransverzalis ízületek közös tengelye mentén történő mozgása következtében?",
+    "type": "bool",
+    "answers": [
+      { "text": "cranialis és antero-posterior irányban", "value": false },
+      { "text": "transversalis és antero-posterior irányban", "value": false },
+      { "text": "supero-lateralis irányban", "value": true },
+      { "text": "caudalis irányban", "value": false }
+    ]
+  },
+  {
+    "question": "Mellkasműtétet követően fokozott figyelmet kell fordítani a váladék mobilizálására és kiürítésére, mert a beteg légzése a váladék retenciója miatt elégtelenné válhat.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": true },
+      { "text": "Hamis", "value": false }
+    ]
+  },
+  {
+    "question": "Melyek tiltott gyakorlatok median osteotomiát követő első posztoperatív napon?",
+    "type": "multi",
+    "answers": [
+      { "text": "fokozott vállövi retractio", "value": true },
+      { "text": "légző gyakorlatok, vénás keringés támogatása", "value": false },
+      { "text": "asszimetrikus törzs gyakorlatok", "value": true },
+      { "text": "90 fok feletti vállízületi flexió és abdukció", "value": true }
+    ]
+  },
+  {
+    "question": "Válassza ki a FLUTTER/KS pipa hatását!",
+    "type": "bool",
+    "answers": [
+      { "text": "nő a légutakban az ellenállás", "value": false },
+      { "text": "a hörgők összeszűkülnek", "value": false },
+      { "text": "segíti a bronchusváladék transzportját, megakadályozzák a légutak idő előtti összeesését", "value": true },
+      { "text": "kedvezőtlenül befolyásolja a légzési paramétereket.", "value": false }
+    ]
+  },
+  {
+    "question": "Mikor alkalmazzuk az autogén drainage-t?",
+    "type": "bool",
+    "answers": [
+      { "text": "ha nagy mennyiségű váladék van a perifériás légutakban", "value": true },
+      { "text": "ha a betegnek improduktív köhögése van", "value": false },
+      { "text": "hörgőspazmus esetében", "value": false },
+      { "text": "instabil mellkassérülés esetén", "value": false }
+    ]
+  },
+  {
+    "question": "Mely állítások igazak a kilégzés kapcsán?",
+    "type": "multi",
+    "answers": [
+      { "text": "a hasizmok megfeszülésük révén segítik a kilégzés folyamatát", "value": true },
+      { "text": "az intercostales externus és internus izmok egymással kereszt synergizmusban facilitálják a kilégzés folyamatát", "value": false },
+      { "text": "a m. quadratus lumborum a bordakosár elevációjának fokozása révén korlátozza a kilégzést", "value": false },
+      { "text": "a nyugalmi kilégzés passzív folyamat, a nyomás viszonyok, a tüdőszövet flexibilitása és a gravitáció hozzák létre", "value": true }
+    ]
+  },
+  {
+    "question": "Milyen fizioterápiás módszert alkalmazna pleuritis exudatíva esetében?",
+    "type": "multi",
+    "answers": [
+      { "text": "autogén drenázs", "value": false },
+      { "text": "ajakfékes kilégzés", "value": false },
+      { "text": "pozícionálás", "value": true },
+      { "text": "rekeszizom mobilizálása", "value": true }
+    ]
+  },
+  {
+    "question": "Melyik nem tünete az asthmának?",
+    "type": "bool",
+    "answers": [
+      { "text": "csökkent reziduális volumen", "value": true },
+      { "text": "hyperinflált mellkas", "value": false },
+      { "text": "exspiratorikus dyspnoe", "value": false },
+      { "text": "megnyúlt kilégzés", "value": false }
+    ]
+  },
+  {
+    "question": "Akut asthmás roham esetében a mellkas elevált helyzetben van és a rekesz mélyen áll, a bordaközök tágak.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": true },
+      { "text": "Hamis", "value": false }
+    ]
+  },
+  {
+    "question": "Válassza ki mely állítások igazak a légzés idegi szabályozása tekintetében!",
+    "type": "multi",
+    "answers": [
+      { "text": "a légzés akaratlagosan is szabályozható, melynek központja az agykéreg", "value": true },
+      { "text": "a légzőközpont a nyúlt velőben és a híd formatio reticularisaban található", "value": true },
+      { "text": "a perifériás kemoreceptor rendszer a liquor CO2 koncentrációját, a centrális kemoreceptor rendszer pedig a vér pH értékét figyeli", "value": false },
+      { "text": "a légzés legfontosabb befolyásoló paramétere a vérben lévő O2 koncentrációja", "value": false },
+      { "text": "a légzés ritmus szabályozása a reciprok innerváció elvén alapszik", "value": true }
+    ]
+  },
+  {
+    "question": "Melyek a pulmonalis embolia tünetei?",
+    "type": "multi",
+    "answers": [
+      { "text": "dyspnoe", "value": true },
+      { "text": "váladék retentió", "value": false },
+      { "text": "a tüdőszövet kollapszusa az érintett pleura lemezek mögötti területen", "value": false },
+      { "text": "éles lokalizált mellkasi fájdalom", "value": true }
+    ]
+  },
+  {
+    "question": "A Hoover jel az apex behúzódása belégzéskor.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": false },
+      { "text": "Hamis", "value": true }
+    ]
+  },
+  {
+    "question": "A váladékretencó miatt turbulens áramlás jöhet létre a légutakban, nő az esély az atelectasia kialakulására.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": true },
+      { "text": "Hamis", "value": false }
+    ]
+  },
+  {
+    "question": "A rekesz rostjainak mobilizálhatósága (nyújthatóság, erősítés) mélykúszó (daxli) pozícióban.",
+    "type": "multi",
+    "answers": [
+      { "text": "kilégzés során, amikor a centrum tendineum caudalisan mozdul el, a pozíció erősítő hatású a rekeszizom rostjaira nézve", "value": false },
+      { "text": "belégzés során, amikor a centrum tendineum caudalisan mozdul el, a pozíció erősítő hatású a rekeszizom rostjaira nézve", "value": true },
+      { "text": "belégzés során, amikor a centrum tendineum cranialisan mozdul el, a pozíció nyújtó hatású a rekeszizom rostjaira nézve", "value": false },
+      { "text": "kilégzés során, amikor a centrum tendineum cranialisan mozdul el, a pozíció nyújtó hatású a rekeszizom rostjaira nézve", "value": true }
+    ]
+  },
+  {
+    "question": "Ha arteria femoralis szűkülete van a betegnek, akkor a m. quadricepsben érzi a fájdalmat.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": false },
+      { "text": "Hamis – a triceps suraeban érzi", "value": true }
+    ]
+  },
+  {
+    "question": "Lymphodema esetén milyen terápia NEM javasolt?",
+    "type": "multi",
+    "answers": [
+      { "text": "kompressziós terápia", "value": false },
+      { "text": "biciklizés", "value": false },
+      { "text": "szauna", "value": true },
+      { "text": "masszázs", "value": true },
+      { "text": "nyirokdrenázs", "value": false }
+    ]
+  },
+  {
+    "question": "Vénás betegségeknél van stádiumbeosztás.",
+    "type": "bool",
+    "answers": [
+      { "text": "Igaz", "value": false },
+      { "text": "Hamis", "value": true }
+    ]
+  },
+  {
+    "question": "Válassza ki az emphysemára jellemző meghatározást!",
+    "type": "bool",
+    "answers": [
+      { "text": "megnyúlt a belégzés", "value": false },
+      { "text": "a hasznos légzőtérfogat csökken", "value": true },
+      { "text": "a reziduális térfogat csökken", "value": false },
+      { "text": "magasan áll a rekesz", "value": false }
+    ]
+  },
+  {
+    "question": "Mi NEM lehet a következménye az előrehaladott atherosclerosisnak?",
+    "type": "bool",
+    "answers": [
+      { "text": "myocardialis infarktus", "value": false },
+      { "text": "ischemias agyi stoke", "value": false },
+      { "text": "perifériás artériás érbetegség", "value": false },
+      { "text": "mélyvénás trombózis", "value": true }
+    ]
+  },
+  {
+    "question": "Mely állítások igazak a gyaloglási tesztre vonatkozóan?",
+    "type": "multi",
+    "answers": [
+      { "text": "Megmérhetjük a relatív diszbaszikus indexet, ha a beteg addig sétál, amíg a fájdalom olyan erős lesz, hogy a tesztet be kell fejezni.", "value": false },
+      { "text": "Az alsó végtagok nagy- és közepes méretű artériáinak (mikrokeringés) állapota felmérhető.", "value": true },
+      { "text": "A vénás tágulat (varicositas) értékelésére.", "value": false },
+      { "text": "A betegnek folyamatosan 60 lépés/perc sebességgel kell sétálnia, vízszintes felületen.", "value": true }
+    ]
+  },
+  {
+    "question": "Which factor can influence venous circulation positively?",
+    "type": "multi",
+    "answers": [
+      { "text": "elevation of lower limb above level of heart in supine during training", "value": true },
+      { "text": "arterial and venous circulation can be supported by intermittent contractions of muscle of lower limb", "value": true },
+      { "text": "the venous circulation from pelvis to right atrium is supported during deep inhalatiomn by influencing thoraco-abdominal pressure", "value": false },
+      { "text": "the retrograde venous flow can be prevented by venous valves", "value": true }
+    ]
+  },
+  {
+    "question": "Which statements are true about stable angina pectoris?",
+    "type": "multi",
+    "answers": [
+      { "text": "Pain is resistant to sublingual nitromint", "value": false },
+      { "text": "stable means that the cause (the amount of load which causing) of angina is known", "value": false },
+      { "text": "it sign acute myocardial infarction", "value": false },
+      { "text": "symptoms are eliminated at rest due to sublingual nitromint", "value": true },
+      { "text": "it last 10-15 minutes", "value": true },
+      { "text": "chest pain caused by ischemia of myocardium", "value": true }
+    ]
+  },
+  {
+    "question": "What is the characteristic of movement therapy after median sternotomy?",
+    "type": "multi",
+    "answers": [
+      { "text": "Limitation of flexion and abduction of shoulder is 90 degree for 3 months", "value": false },
+      { "text": "prone position is contraindicated for 3 weeks", "value": false },
+      { "text": "thrunk lateral flexion, rotation can be provided after 2 weeks", "value": true },
+      { "text": "asymmetrical excercises with upper extremities can be provided after 2 weeks", "value": true }
+    ]
+  },
+  {
+    "question": "Which physical load tolerance tests are applicable loadability?",
+    "type": "multi",
+    "answers": [
+      { "text": "1 minute walking test", "value": false },
+      { "text": "Spiroergometry load test", "value": true },
+      { "text": "Cooper test", "value": true },
+      { "text": "6 min walking test", "value": true }
+    ]
+  },
+  {
+    "question": "What the aim of interval training?",
+    "type": "bool",
+    "answers": [
+      { "text": "costant continouos load of muscles of lower limbs", "value": false },
+      { "text": "intermittent alternation of phases of resting and targeted loading of affeccted muscles in arterial stenosis", "value": false },
+      { "text": "intermittent alternation of phases of resting and loading of muscles of the lower limb", "value": true },
+      { "text": "intermitten alternation of phases of resting and targeted loading of affected muscles above the level of obliteration of the artery.", "value": false }
+    ]
+  },
+  {
+    "question": "Which statements are true about muscle pump mechanism?",
+    "type": "multi",
+    "answers": [
+      { "text": "It plays an important role during venous traning", "value": true },
+      { "text": "The arterial circulation from proximal to distal is supported indirectly by dorsal and plantar flexion in talocrural joint in Trendelenburg position due to dicreased peripherial pressure", "value": false },
+      { "text": "Venous and lymphatic circulation are supported by intermittent manual pumping in upper limb of lymphoedema", "value": true },
+      { "text": "The venous sirculation from distal to proximal is supperted and retrograde circulation is prevented by dynamic dorsal flexion in talocrural joint in sitting position during arterial training", "value": false }
+    ]
+  },
+  {
+    "question": "Which statement are true about Ratchow-test?",
+    "type": "multi",
+    "answers": [
+      { "text": "Condition of microcirculation is assessed", "value": true },
+      { "text": "this test is applicable in case of varicosity and venous valve insufficiency of lower limb", "value": false },
+      { "text": "this test is carried out in supine position while affected lower limb is elevated and talocrural circumduction is provided by the patient actively for 3-5 minutes", "value": true },
+      { "text": "the test is postive if spotted or diffuse whitening is observed and time of reactive hyperaemia on hanging lower limb is longer than 5-10 seconds", "value": true }
+    ]
+  },
+  {
+    "question": "Which statement is true?",
+    "type": "bool",
+    "answers": [
+      { "text": "Loadability of a cardiac patients is 5MET if 300-375 meters were achieved during 6 minute walking test", "value": false },
+      { "text": "Loadability of cardiac patient in II NYHA stage is 3 MET", "value": false },
+      { "text": "((220-age)- HR rest)x0.50 and 0.75 plus HRrest is the correct Karvonen formula for determination of optimal training target HR for obes elderly people.", "value": false },
+      { "text": "Loadability of an untrained healthy young adult is 9-12MET", "value": true }
+    ]
+  },
+  {
+    "question": "The mucociliary activity is increased by inflammatory courses due to pneumonia so recovery period is shortened.",
+    "type": "bool",
+    "answers": [
+      { "text": "True", "value": false },
+      { "text": "False", "value": true }
+    ]
+  },
+  {
+    "question": "Which are symptoms of emphysema?",
+    "type": "multi",
+    "answers": [
+      { "text": "Residual volume is increased, barrel chest can be observed.", "value": true },
+      { "text": "The useful respiratory volume is increased.", "value": false },
+      { "text": "Long lasting and whistle inspiration due to obstructive problem.", "value": false },
+      { "text": "Diaphragm muscle is contractured", "value": true }
+    ]
+  },
+  {
+    "question": "Which statements are true about pulmonal embolism?",
+    "type": "multi",
+    "answers": [
+      { "text": "Symptoms can be haemoptoe, dyspnea, sharp local chest pain.", "value": true },
+      { "text": "Training program can be started immediately in order to shortened recovery period.", "value": false },
+      { "text": "Deep veinal thrombosis can be in the background in most cases.", "value": true },
+      { "text": "Thrombus is in pulmonal circulation", "value": true }
+    ]
+  },
+  {
+    "question": "Part of metabolic syndrome, except:",
+    "type": "bool",
+    "answers": [
+      { "text": "obesity", "value": false },
+      { "text": "disturbance of carbohydrate metabolism", "value": false },
+      { "text": "hypotension", "value": true },
+      { "text": "dyslipidaemia", "value": false }
+    ]
+  }
+]
